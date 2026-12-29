@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>Repify - Gym &amp; Home Workout Trainer | 100% Offline Fitness App</title>
+  <meta name="description" content="Train smarter offline with Repify: 326 gym and home exercises with looping video demos and muscle anatomy maps, 16 structured training plans, custom routines, guided workout player, 6 meal guides, and 7 fitness calculators.">
+  <meta name="keywords" content="Repify, gym workout app, home workout no equipment, offline fitness app, workout planner, muscle anatomy guide, custom workout routine, BMI calculator, 1RM estimator, diet guide">
+  <meta name="author" content="Repify">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://repifyworkout.github.io/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://repifyworkout.github.io/">
+  <meta property="og:title" content="Repify - Gym &amp; Home Workout Trainer">
+  <meta property="og:description" content="326 offline exercises, 16 multi-week plans, custom routines, guided rest timer, 6 meal guides &amp; 7 fitness calculators. Free on Android.">
+  <meta property="og:image" content="https://repifyworkout.github.io/assets/og_banner.webp">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://repifyworkout.github.io/">
+  <meta name="twitter:title" content="Repify - Gym &amp; Home Workout Trainer">
+  <meta name="twitter:description" content="Train anywhere, 100% offline. 326 gym &amp; bodyweight exercises, structured splits, nutrition guides, and calculators.">
+  <meta name="twitter:image" content="https://repifyworkout.github.io/assets/og_banner.webp">
+
+  <!-- Favicons & Fonts -->
+  <link rel="icon" type="image/webp" href="assets/favicon.webp">
+  <link rel="apple-touch-icon" href="assets/app_icon.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Schema.org Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Repify",
+    "operatingSystem": "Android",
+    "applicationCategory": "HealthApplication",
+    "softwareVersion": "1.0.1",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Repify is an offline gym and home workout trainer featuring 326 exercises with looping demos and muscle highlights, 16 curated multi-week programs, custom routine builder, guided workout player, 6 diet guides, and 7 fitness calculators.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.repify.workout"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header Navigation
+       ========================================================================== -->
+  <header class="site-header" id="top">
+    <div class="nav-backdrop" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <a href="#top" class="brand-logo" aria-label="Repify Home">
+          <img src="assets/repify_logo.webp" alt="Repify" class="brand-wordmark" width="128" height="48">
+        </a>
+      </div>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li class="nav-drawer-header">
+            <img src="assets/repify_logo.webp" alt="Repify" class="brand-wordmark" width="108" height="40">
+            <button class="nav-close-btn" type="button" aria-label="Close navigation menu">&times;</button>
+          </li>
+          <li><a href="#top" class="nav-link active">Home</a></li>
+          <li><a href="#exercises" class="nav-link">Exercises</a></li>
+          <li><a href="#plans" class="nav-link">Plans</a></li>
+          <li><a href="#tools" class="nav-link">Diet &amp; Tools</a></li>
+          <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.repify.workout" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.792 12 3.61 22.186c-.198-.198-.31-.47-.31-.762V2.576c0-.292.112-.564.31-.762zM15.207 13.414l2.585 2.586-11.834 6.76 9.249-9.346zm0-2.828L5.958 1.24l11.834 6.76-2.585 2.586zm1.414 1.414l3.965 2.266c.642.367 1.014.992 1.014 1.734s-.372 1.367-1.014 1.734l-3.965 2.266-2.414-2.414 2.414-2.414z"/>
+          </svg>
+          <span>Download App</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         Hero Section (with Interactive App Screen Dock)
+         ========================================================================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <img src="assets/favicon.webp" alt="" class="hero-eyebrow-icon" width="24" height="24" aria-hidden="true">
+            <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+            <span>Android App &bull; 100% Offline Ready</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-line">Train Smarter.</span>
+            <span class="title-line text-accent">Anywhere, Offline.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Your structured gym and home training companion. Master 326 offline exercises with looping demos and muscle anatomy maps, follow 16 multi-week plans, build custom routines, log every set, and dial in your nutrition with 6 meal guides and 7 built-in calculators.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://play.google.com/store/apps/details?id=com.repify.workout" target="_blank" rel="noopener noreferrer" class="btn-playstore" aria-label="Get Repify on Google Play">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186c-.198-.198-.31-.47-.31-.762V2.576c0-.292.112-.564.31-.762zM15.207 13.414l2.585 2.586-11.834 6.76 9.249-9.346zm0-2.828L5.958 1.24l11.834 6.76-2.585 2.586zm1.414 1.414l3.965 2.266c.642.367 1.014.992 1.014 1.734s-.372 1.367-1.014 1.734l-3.965 2.266-2.414-2.414 2.414-2.414z"/>
+              </svg>
+              <div>
+                <span class="btn-text-sub">GET IT ON</span>
+                <span class="btn-text-main">Google Play</span>
+              </div>
+            </a>
+
+            <button class="btn-qr-trigger" type="button" aria-label="Scan QR Code to download Repify">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+                <path d="M14 14h3v3h-3zM20 14v.01M17 20h3v-3M14 20h.01"></path>
+              </svg>
+              <span>Scan QR Code</span>
+            </button>
+          </div>
+
+          <ul class="hero-trust-list">
+            <li class="hero-trust-item">
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              <span>100% Free &amp; Unlocked</span>
+            </li>
+            <li class="hero-trust-item">
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              <span>Works 100% Offline</span>
+            </li>
+            <li class="hero-trust-item">
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              <span>No Login Required</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-screen-dock">
+            <button type="button" class="hero-screen-frame" id="heroScreenFrame" data-lightbox-index="0" aria-label="Open full-size app preview">
+              <img id="heroPreviewImg" src="assets/screens/01_workout_hub.webp" alt="Repify Gym and Home Workout Hub" width="720" height="1280">
+            </button>
+            <div class="hero-screen-nav" role="tablist" aria-label="Preview Repify screens">
+              <button type="button" class="stage-tab is-active" data-index="0" data-img="assets/screens/01_workout_hub.webp" data-alt="Repify Gym and Home Workout Hub" role="tab" aria-selected="true"><span class="tab-dot"></span><span>Workouts</span></button>
+              <button type="button" class="stage-tab" data-index="1" data-img="assets/screens/02_exercise_demos.webp" data-alt="Repify Looping Exercise Demos and Muscle Maps" role="tab" aria-selected="false"><span class="tab-dot"></span><span>Demos</span></button>
+              <button type="button" class="stage-tab" data-index="2" data-img="assets/screens/03_training_plans.webp" data-alt="Repify 16 Structured Training Plans" role="tab" aria-selected="false"><span class="tab-dot"></span><span>Plans</span></button>
+              <button type="button" class="stage-tab" data-index="3" data-img="assets/screens/04_guided_player.webp" data-alt="Repify Guided Workout Player and Rest Timer" role="tab" aria-selected="false"><span class="tab-dot"></span><span>Player</span></button>
+              <button type="button" class="stage-tab" data-index="4" data-img="assets/screens/05_custom_routines.webp" data-alt="Repify Custom Routines Weekly Builder" role="tab" aria-selected="false"><span class="tab-dot"></span><span>Routines</span></button>
+              <button type="button" class="stage-tab" data-index="5" data-img="assets/screens/06_diet_nutrition.webp" data-alt="Repify Diet and Nutrition Meal Guides" role="tab" aria-selected="false"><span class="tab-dot"></span><span>Diet</span></button>
+              <button type="button" class="stage-tab" data-index="6" data-img="assets/screens/07_fitness_calculators.webp" data-alt="Repify Built-In Fitness Calculators" role="tab" aria-selected="false"><span class="tab-dot"></span><span>Tools</span></button>
+              <button type="button" class="stage-tab" data-index="7" data-img="assets/screens/08_progress_offline.webp" data-alt="Repify Progress Tracking and Cloud Sync" role="tab" aria-selected="false"><span class="tab-dot"></span><span>Progress</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Key App Highlights Bar (Truthful Catalog Numbers)
+         ========================================================================== -->
+    <section class="stats-bar" aria-label="Repify app highlights">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">326</div>
+          <div class="stat-label">Offline Exercises</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">137</div>
+          <div class="stat-label">Bodyweight Home Moves</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">16</div>
+          <div class="stat-label">Curated Training Plans</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">6</div>
+          <div class="stat-label">Structured Meal Guides</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">7</div>
+          <div class="stat-label">Fitness Calculators</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Interactive Exercise Demo Showcase
+         ========================================================================== -->
+    <section id="exercises" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Offline Exercise Library</div>
+          <h2 class="section-title">Looping Demos &amp; <span>Muscle Maps</span></h2>
+          <p class="section-desc">
+            Every exercise in Repify runs 100% offline with clean looping form demonstrations, highlighted target muscle illustrations, step-by-step instructions, common mistakes, and coach advice.
+          </p>
+        </div>
+
+        <div class="exercise-categories" role="tablist" aria-label="Exercise categories">
+          <button type="button" class="tab-btn active" data-category="chest" role="tab" aria-selected="true">Chest</button>
+          <button type="button" class="tab-btn" data-category="back" role="tab" aria-selected="false">Back</button>
+          <button type="button" class="tab-btn" data-category="shoulders" role="tab" aria-selected="false">Shoulders</button>
+          <button type="button" class="tab-btn" data-category="arms" role="tab" aria-selected="false">Arms</button>
+          <button type="button" class="tab-btn" data-category="abs" role="tab" aria-selected="false">Abs &amp; Core</button>
+          <button type="button" class="tab-btn" data-category="legs" role="tab" aria-selected="false">Legs</button>
+          <button type="button" class="tab-btn" data-category="cardio" role="tab" aria-selected="false">Cardio</button>
+        </div>
+
+        <div class="exercise-showcase-card">
+          <div class="exercise-media-frame" id="exMediaFrame">
+            <span class="exercise-offline-badge">Offline Loop</span>
+            <video id="exVideo" src="assets/videos/chest.mp4" poster="assets/videos/chest_poster.webp" autoplay loop muted playsinline preload="metadata"></video>
+          </div>
+
+          <div class="exercise-details">
+            <h3 class="exercise-title" id="exTitle">Barbell Bench Press (Flat)</h3>
+
+            <div class="exercise-meta-row">
+              <span class="meta-chip">Equipment: <strong id="exEquipment">Barbell</strong></span>
+              <span class="meta-chip">Target: <strong id="exTargetMuscle">Chest (Pectorals)</strong></span>
+            </div>
+
+            <div class="muscle-diagram-box">
+              <div class="muscle-thumb">
+                <img id="exMuscleImg" src="assets/muscles/pectoralis_major.webp" alt="Chest (Pectorals) muscle illustration" width="280" height="280">
+              </div>
+              <div class="muscle-diagram-text">
+                <h4>Target Muscle Activation</h4>
+                <p class="muscle-primary">Primary: <span id="exPrimaryMuscle">Chest (Pectorals)</span></p>
+                <p class="muscle-secondary">Secondary: <span id="exSecondaryMuscle">Triceps, Shoulders</span></p>
+              </div>
+            </div>
+
+            <ol class="exercise-instructions" id="exInstructions">
+              <li>Lie flat on a bench and grip the barbell slightly wider than shoulder-width apart.</li>
+              <li>Unrack the bar and hold it directly above your chest with arms extended.</li>
+              <li>Lower the bar to your mid-chest by bending your elbows at roughly 45 degrees.</li>
+              <li>Press the bar back up to the starting position under full control.</li>
+            </ol>
+
+            <div class="coach-tip-box">
+              <strong>Coach Advice:</strong> <span id="exCoachTip">Pin your shoulder blades into the pad and drive your feet into the floor while pressing cleanly up toward eye level.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Structured Workout Programs (All 16 Curated Plans)
+         ========================================================================== -->
+    <section id="plans" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">16 Curated Programs</div>
+          <h2 class="section-title">Structured <span>Training Plans</span></h2>
+          <p class="section-desc">
+            Multi-week splits (12 to 24 weeks) with phase-based volume progression, mapped rest days, and automatic week tracking. All 16 programs are unlocked inside Repify.
+          </p>
+        </div>
+
+        <div class="plan-filters" role="group" aria-label="Filter workout programs">
+          <button type="button" class="filter-pill active" data-filter="featured" aria-pressed="true">Featured (6)</button>
+          <button type="button" class="filter-pill" data-filter="foundations" aria-pressed="false">Foundations (3)</button>
+          <button type="button" class="filter-pill" data-filter="fat_loss" aria-pressed="false">Fat Loss (4)</button>
+          <button type="button" class="filter-pill" data-filter="muscle_strength" aria-pressed="false">Muscle &amp; Strength (6)</button>
+          <button type="button" class="filter-pill" data-filter="focus_recovery" aria-pressed="false">Focus &amp; Recovery (3)</button>
+          <button type="button" class="filter-pill" data-filter="all" aria-pressed="false">All Programs (16)</button>
+        </div>
+
+        <div class="plans-grid">
+          <!-- Foundations (3) -->
+          <article class="plan-card" data-category="foundations" data-featured="true">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_beginner.webp" alt="Full Body Foundation (Gym)" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Foundations</span>
+              <span class="plan-duration-badge">~40 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Full Body Foundation (Gym)</h3>
+              <p class="plan-summary">Build proper movement patterns, strength, and confidence across 3 balanced full-body sessions every week.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">3 Days / Wk</span>
+                <span class="plan-chip">Gym</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="foundations" data-featured="true">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_home.webp" alt="Zero-Equipment Home Shred" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Foundations</span>
+              <span class="plan-duration-badge">25–30 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Zero-Equipment Home Shred</h3>
+              <p class="plan-summary">100% pure bodyweight home training pairing upper push, lower burn, full-body cardio, and core stability.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">No Equipment</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="foundations" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_dumbbell.webp" alt="Dumbbell-Only Body Recomp" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Foundations</span>
+              <span class="plan-duration-badge">~40 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Dumbbell-Only Body Recomp</h3>
+              <p class="plan-summary">Build lean muscle and lose fat simultaneously using only dumbbells plus a bench, step, or floor space.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">Dumbbells</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fat Loss (4) -->
+          <article class="plan-card" data-category="fat_loss" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_cardio.webp" alt="Weight Loss Program" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Fat Loss</span>
+              <span class="plan-duration-badge">35–40 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Weight Loss Program</h3>
+              <p class="plan-summary">Approachable calorie-burning mix of treadmill/bike cardio, circuit lifting, core work, and active recovery.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">5 Days / Wk</span>
+                <span class="plan-chip">Gym + Cardio</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="fat_loss" data-featured="true">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_chest.webp" alt="12-Week Lean Cut (Gym)" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Fat Loss</span>
+              <span class="plan-duration-badge">35–45 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">12-Week Lean Cut (Gym)</h3>
+              <p class="plan-summary">Hold onto hard-earned muscle while leaning out with heavy upper/lower work, metabolic circuits, and finishers.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">5 Days / Wk</span>
+                <span class="plan-chip">Full Gym</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="fat_loss" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_bodyweight.webp" alt="20–30 Min Daily HIIT &amp; Core" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Fat Loss</span>
+              <span class="plan-duration-badge">25–28 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">20–30 Min Daily HIIT &amp; Core</h3>
+              <p class="plan-summary">High-output bodyweight cardio, plyometrics, and core circuits with realistic 20–35s recovery windows.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">5 Days / Wk</span>
+                <span class="plan-chip">No Equipment</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="fat_loss" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_shoulder.webp" alt="Athlete Body Workout" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Fat Loss</span>
+              <span class="plan-duration-badge">35–40 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Athlete Body Workout</h3>
+              <p class="plan-summary">Explosive jumps, hex-bar pulls, kettlebell power, med-ball slams, battle ropes, and rotational core strength.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">Functional Gear</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Muscle & Strength (6) -->
+          <article class="plan-card" data-category="muscle_strength" data-featured="true">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_ppl.webp" alt="Push / Pull / Legs (6-Day)" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Muscle &amp; Strength</span>
+              <span class="plan-duration-badge">45–50 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Push / Pull / Legs (6-Day)</h3>
+              <p class="plan-summary">True 6-day Push/Pull/Legs rotation with distinct Heavy A days and Volume B angles for maximum growth.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">6 Days / Wk</span>
+                <span class="plan-chip">Full Gym + Bar</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="muscle_strength" data-featured="true">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_strength.webp" alt="Mass Gain Program" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Muscle &amp; Strength</span>
+              <span class="plan-duration-badge">45–55 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Mass Gain Program</h3>
+              <p class="plan-summary">High-return compound hypertrophy split built to pack on size across chest, back, legs, shoulders, and arms.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">Full Gym</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="muscle_strength" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_back.webp" alt="Upper / Lower Hypertrophy" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Muscle &amp; Strength</span>
+              <span class="plan-duration-badge">45–50 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Upper / Lower Hypertrophy</h3>
+              <p class="plan-summary">Hit every muscle twice per week with strength-focused A days and volume-focused B days for optimal recovery.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">Full Gym + Bar</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="muscle_strength" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_bodyweight.webp" alt="Home Muscle Builder" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Muscle &amp; Strength</span>
+              <span class="plan-duration-badge">~35 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Home Muscle Builder</h3>
+              <p class="plan-summary">Progressive calisthenics strength pairing dips, pike/decline push-ups, pull-ups, split squats, and L-sits.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">BW + Bar/Sliders</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="muscle_strength" data-featured="true">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_arm.webp" alt="Professional Powerlifting" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Muscle &amp; Strength</span>
+              <span class="plan-duration-badge">~50 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Professional Powerlifting</h3>
+              <p class="plan-summary">Built around heavy 5&times;5 squat, bench, deadlift, and overhead press days with targeted strength accessories.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">Barbell / Rack</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="muscle_strength" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_chest.webp" alt="5-Day Classic Muscle Split" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Muscle &amp; Strength</span>
+              <span class="plan-duration-badge">40–50 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">5-Day Classic Muscle Split</h3>
+              <p class="plan-summary">Full 6-month classic split giving Chest, Back, Legs, Shoulders, and Arms their own dedicated day each week.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">24 Weeks</span>
+                <span class="plan-chip">5 Days / Wk</span>
+                <span class="plan-chip">Full Gym</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Focus & Recovery (3) -->
+          <article class="plan-card" data-category="focus_recovery" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_abs.webp" alt="12-Week Abs &amp; Core Sculpt" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Focus &amp; Recovery</span>
+              <span class="plan-duration-badge">~20 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">12-Week Abs &amp; Core Sculpt</h3>
+              <p class="plan-summary">Balanced 5-move core training covering upper abs, lower abs, obliques, anti-extension, and deep stability.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">BW + Bar/Wheel</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="focus_recovery" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_legs.webp" alt="Strong Legs &amp; Glutes" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Focus &amp; Recovery</span>
+              <span class="plan-duration-badge">40–45 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Strong Legs &amp; Glutes</h3>
+              <p class="plan-summary">Build stronger, fuller legs and glutes with heavy thrusts, squats, RDLs, unilateral lunges, and band finishers.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">Full Gym + Band</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card" data-category="focus_recovery" data-featured="false">
+            <div class="plan-card-media">
+              <img src="assets/covers/plan_stretch.webp" alt="Mobility, Flexibility &amp; Recovery" loading="lazy">
+              <div class="plan-card-overlay"></div>
+              <span class="plan-cat-badge">Focus &amp; Recovery</span>
+              <span class="plan-duration-badge">18–20 min / day</span>
+            </div>
+            <div class="plan-card-body">
+              <h3 class="plan-title">Mobility, Flexibility &amp; Recovery</h3>
+              <p class="plan-summary">Daily joint care, hip/hamstring mobility, thoracic flow, and spinal decompression to move pain-free.</p>
+              <div class="plan-meta-row">
+                <span class="plan-chip chip-blue">12 Weeks</span>
+                <span class="plan-chip">4 Days / Wk</span>
+                <span class="plan-chip">No Equipment</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Feature Spotlight 1: Guided Workout Player & Custom Routines
+         ========================================================================== -->
+    <section id="features" class="section">
+      <div class="container feature-split-grid">
+        <div class="feature-split-content">
+          <div class="section-tag">Guided Workout Player</div>
+          <h2>Log Every Set, <span>Rep &amp; Rest.</span></h2>
+          <p>
+            Stay focused between sets. Repify&rsquo;s live player puts previous lift history, rest countdowns, muscle maps, coaching cues, and crash-safe draft saving into one fast screen.
+          </p>
+
+          <ul class="feature-split-list">
+            <li class="feature-split-item">
+              <div class="feature-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg>
+              </div>
+              <div class="feature-item-text">
+                <h3>Automatic Rest Timer &amp; Alerts</h3>
+                <p>Starts automatically when you check a set, with -15s/+15s quick controls, sound, and vibration toggles.</p>
+              </div>
+            </li>
+            <li class="feature-split-item">
+              <div class="feature-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+              </div>
+              <div class="feature-item-text">
+                <h3>Custom Routine Builder</h3>
+                <p>Build your own weekly splits in My Routines, save any program day, or add exercises straight from their detail view.</p>
+              </div>
+            </li>
+            <li class="feature-split-item">
+              <div class="feature-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="feature-item-text">
+                <h3>Personal Records &amp; Draft Safety</h3>
+                <p>Automatically saves unfinished sessions across app closes and detects new PRs and weekly streaks in Room storage.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="https://play.google.com/store/apps/details?id=com.repify.workout" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Download Repify Free
+          </a>
+        </div>
+
+        <div class="feature-split-visual">
+          <button type="button" class="feature-poster-frame" data-lightbox-index="3" aria-label="View Guided Workout Player screenshot">
+            <img src="assets/screens/04_guided_player.webp" alt="Repify Guided Workout Player" loading="lazy" width="720" height="1280">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Feature Spotlight 2: Gym & Home Modes + Optional Cloud Sync
+         ========================================================================== -->
+    <section class="section section-alt">
+      <div class="container feature-split-grid is-reversed">
+        <div class="feature-split-content">
+          <div class="section-tag">Gym &amp; Home Modes</div>
+          <h2>Switch Between <span>Gym &amp; Home</span> in One Tap.</h2>
+          <p>
+            No dumbbells today? Switch the Workout tab from Gym (326 exercises) to Home (137 bodyweight exercises) and keep your training streak moving without missing a beat.
+          </p>
+
+          <ul class="feature-split-list">
+            <li class="feature-split-item">
+              <div class="feature-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="feature-item-text">
+                <h3>137 Zero-Equipment Exercises</h3>
+                <p>Dedicated bodyweight training across Chest, Back, Shoulders, Arms, Abs, Legs, and Cardio.</p>
+              </div>
+            </li>
+            <li class="feature-split-item">
+              <div class="feature-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="feature-item-text">
+                <h3>No Login Wall &amp; Optional Backup</h3>
+                <p>Start immediately in guest mode, or optionally sign in with Google to back up your routines, notes, and workout history.</p>
+              </div>
+            </li>
+            <li class="feature-split-item">
+              <div class="feature-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h14" stroke-linecap="round"/></svg>
+              </div>
+              <div class="feature-item-text">
+                <h3>Personalized Onboarding &amp; kg / lb</h3>
+                <p>Match plans to your goal, focus areas, and schedule, with live kg/lb unit switching and custom week start day.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="#tools" class="btn btn-secondary">
+            Explore Diet &amp; Calculators
+          </a>
+        </div>
+
+        <div class="feature-split-visual">
+          <button type="button" class="feature-poster-frame" data-lightbox-index="7" aria-label="View Progress and Cloud Sync screenshot">
+            <img src="assets/screens/08_progress_offline.webp" alt="Repify Progress Tracking and Cloud Sync" loading="lazy" width="720" height="1280">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Diet Guides & Interactive Fitness Calculators
+         ========================================================================== -->
+    <section id="tools" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Diet &amp; Utility</div>
+          <h2 class="section-title">6 Meal Guides &amp; <span>Smart Calculators</span></h2>
+          <p class="section-desc">
+            Fuel your training with goal-tailored daily meal plans and live math tools built directly into Repify—and try 3 of them right here on the web.
+          </p>
+        </div>
+
+        <!-- 6 Real Diet Guides from DietGuidesCatalog.kt -->
+        <div class="diets-grid">
+          <article class="diet-card">
+            <div class="diet-card-media">
+              <img src="assets/covers/diet_gain.webp" alt="Clean Muscle Gain meal guide" loading="lazy">
+              <span class="diet-kcal-badge">~2,600 kcal / day</span>
+            </div>
+            <div class="diet-card-body">
+              <h3>Clean Muscle Gain</h3>
+              <p>High-protein meal guide</p>
+              <div class="macro-row">
+                <div class="macro-pill"><strong>170g</strong><span>Protein</span></div>
+                <div class="macro-pill"><strong>310g</strong><span>Carbs</span></div>
+                <div class="macro-pill"><strong>75g</strong><span>Fats</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="diet-card">
+            <div class="diet-card-media">
+              <img src="assets/covers/diet_loss.webp" alt="Lean Fat Loss meal guide" loading="lazy">
+              <span class="diet-kcal-badge">~1,950 kcal / day</span>
+            </div>
+            <div class="diet-card-body">
+              <h3>Lean Fat Loss</h3>
+              <p>Calorie-conscious meals</p>
+              <div class="macro-row">
+                <div class="macro-pill"><strong>165g</strong><span>Protein</span></div>
+                <div class="macro-pill"><strong>175g</strong><span>Carbs</span></div>
+                <div class="macro-pill"><strong>55g</strong><span>Fats</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="diet-card">
+            <div class="diet-card-media">
+              <img src="assets/covers/diet_veg.webp" alt="Vegetarian High Protein meal guide" loading="lazy">
+              <span class="diet-kcal-badge">~2,200 kcal / day</span>
+            </div>
+            <div class="diet-card-body">
+              <h3>Vegetarian High Protein</h3>
+              <p>Budget-friendly nutrition</p>
+              <div class="macro-row">
+                <div class="macro-pill"><strong>135g</strong><span>Protein</span></div>
+                <div class="macro-pill"><strong>255g</strong><span>Carbs</span></div>
+                <div class="macro-pill"><strong>65g</strong><span>Fats</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="diet-card">
+            <div class="diet-card-media">
+              <img src="assets/covers/diet_weight_gain.webp" alt="Healthy Weight Gain meal guide" loading="lazy">
+              <span class="diet-kcal-badge">~3,050 kcal / day</span>
+            </div>
+            <div class="diet-card-body">
+              <h3>Healthy Weight Gain</h3>
+              <p>Shakes &amp; calorie-dense whole foods</p>
+              <div class="macro-row">
+                <div class="macro-pill"><strong>165g</strong><span>Protein</span></div>
+                <div class="macro-pill"><strong>385g</strong><span>Carbs</span></div>
+                <div class="macro-pill"><strong>95g</strong><span>Fats</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="diet-card">
+            <div class="diet-card-media">
+              <img src="assets/covers/diet_fit_body.webp" alt="Fit Body Balance meal guide" loading="lazy">
+              <span class="diet-kcal-badge">~2,300 kcal / day</span>
+            </div>
+            <div class="diet-card-body">
+              <h3>Fit Body Balance</h3>
+              <p>Everyday athletic wellness</p>
+              <div class="macro-row">
+                <div class="macro-pill"><strong>145g</strong><span>Protein</span></div>
+                <div class="macro-pill"><strong>270g</strong><span>Carbs</span></div>
+                <div class="macro-pill"><strong>70g</strong><span>Fats</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="diet-card">
+            <div class="diet-card-media">
+              <img src="assets/covers/diet_fast_shred.webp" alt="High-Volume Cut meal guide" loading="lazy">
+              <span class="diet-kcal-badge">~1,750 kcal / day</span>
+            </div>
+            <div class="diet-card-body">
+              <h3>High-Volume Cut</h3>
+              <p>Filling meals &amp; 16:8 option</p>
+              <div class="macro-row">
+                <div class="macro-pill"><strong>155g</strong><span>Protein</span></div>
+                <div class="macro-pill"><strong>145g</strong><span>Carbs</span></div>
+                <div class="macro-pill"><strong>55g</strong><span>Fats</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Web Calculators -->
+        <div class="calc-wrapper">
+          <div class="calc-subhead">
+            <h3>Try Repify Calculators Live</h3>
+            <p>All 7 tools (BMI, Calories, Protein, Macros, Water, Body Fat % &amp; 1RM) run offline inside the app.</p>
+          </div>
+
+          <div class="calc-container">
+            <div class="calc-nav" role="tablist" aria-label="Fitness calculators">
+              <button type="button" class="calc-tab-btn active" data-target="paneBmi" role="tab" aria-selected="true">BMI Calculator</button>
+              <button type="button" class="calc-tab-btn" data-target="paneCalorie" role="tab" aria-selected="false">Calories &amp; Macros</button>
+              <button type="button" class="calc-tab-btn" data-target="pane1rm" role="tab" aria-selected="false">1RM Estimator</button>
+            </div>
+
+            <div class="calc-body">
+              <!-- BMI -->
+              <div id="paneBmi" class="calc-pane active">
+                <div class="unit-switch">
+                  <button type="button" class="unit-btn bmi-unit-btn active" data-unit="metric">Metric (cm / kg)</button>
+                  <button type="button" class="unit-btn bmi-unit-btn" data-unit="imperial">Imperial (ft, in / lbs)</button>
+                </div>
+
+                <form id="bmiForm">
+                  <div class="calc-form-grid">
+                    <div class="form-group field-metric">
+                      <label class="form-label" for="bmiHeightCm">Height (cm)</label>
+                      <input type="number" id="bmiHeightCm" class="form-input" min="100" max="250" value="175" required>
+                    </div>
+                    <div class="form-group field-metric">
+                      <label class="form-label" for="bmiWeightKg">Weight (kg)</label>
+                      <input type="number" id="bmiWeightKg" class="form-input" min="20" max="250" value="72" required>
+                    </div>
+
+                    <div class="form-group field-imperial" style="display:none;">
+                      <label class="form-label" for="bmiHeightFt">Height (ft &amp; in)</label>
+                      <div class="imperial-pair">
+                        <input type="number" id="bmiHeightFt" class="form-input" min="3" max="8" value="5" aria-label="Feet">
+                        <input type="number" id="bmiHeightIn" class="form-input" min="0" max="11" value="9" aria-label="Inches">
+                      </div>
+                    </div>
+                    <div class="form-group field-imperial" style="display:none;">
+                      <label class="form-label" for="bmiWeightLbs">Weight (lbs)</label>
+                      <input type="number" id="bmiWeightLbs" class="form-input" min="45" max="550" value="160">
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary" style="width:100%;">Calculate BMI</button>
+                </form>
+
+                <div id="bmiResultBox" class="calc-result-box" aria-live="polite">
+                  <div class="calc-score" id="bmiScore">23.5</div>
+                  <div class="calc-category" id="bmiCategory">Healthy Weight</div>
+                  <p class="calc-message" id="bmiMessage"></p>
+                </div>
+              </div>
+
+              <!-- Calories & Macros -->
+              <div id="paneCalorie" class="calc-pane">
+                <form id="calorieForm">
+                  <div class="calc-form-grid">
+                    <div class="form-group">
+                      <label class="form-label" for="calSex">Profile</label>
+                      <select id="calSex" class="form-select">
+                        <option value="male" selected>Men</option>
+                        <option value="female">Women</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="calAge">Age</label>
+                      <input type="number" id="calAge" class="form-input" min="14" max="90" value="28" required>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="calHeight">Height (cm)</label>
+                      <input type="number" id="calHeight" class="form-input" min="120" max="240" value="175" required>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="calWeight">Weight (kg)</label>
+                      <input type="number" id="calWeight" class="form-input" min="30" max="220" value="72" required>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="calActivity">Weekly Activity</label>
+                      <select id="calActivity" class="form-select">
+                        <option value="1.375">Light (1–3 days / wk)</option>
+                        <option value="1.55" selected>Moderate (3–5 days / wk)</option>
+                        <option value="1.725">Active (6–7 days / wk)</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="calGoal">Goal</label>
+                      <select id="calGoal" class="form-select">
+                        <option value="loss">Fat Loss</option>
+                        <option value="maintain">Maintain</option>
+                        <option value="gain" selected>Muscle Gain</option>
+                      </select>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary" style="width:100%;">Calculate Daily Targets</button>
+                </form>
+
+                <div id="calorieResultBox" class="calc-result-box" aria-live="polite">
+                  <div class="calc-score" id="calScore">2,850 kcal</div>
+                  <div class="calc-category">Recommended Daily Intake</div>
+                  <div class="calc-zones">
+                    <div class="calc-zone"><strong id="calProtein">137g</strong><span>Protein</span></div>
+                    <div class="calc-zone"><strong id="calCarbs">398g</strong><span>Carbs</span></div>
+                    <div class="calc-zone"><strong id="calFats">79g</strong><span>Fats</span></div>
+                  </div>
+                  <p class="calc-message" id="calMessage" style="margin-top:14px;"></p>
+                </div>
+              </div>
+
+              <!-- 1RM Estimator -->
+              <div id="pane1rm" class="calc-pane">
+                <form id="oneRmForm">
+                  <div class="calc-form-grid">
+                    <div class="form-group">
+                      <label class="form-label" for="rmWeight">Lift Weight</label>
+                      <input type="number" id="rmWeight" class="form-input" min="1" step="0.5" value="80" required>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="rmUnit">Unit</label>
+                      <select id="rmUnit" class="form-select">
+                        <option value="kg" selected>Kilograms (kg)</option>
+                        <option value="lbs">Pounds (lbs)</option>
+                      </select>
+                    </div>
+                    <div class="form-group form-group-full">
+                      <label class="form-label" for="rmReps">Repetitions Completed (1–30)</label>
+                      <input type="number" id="rmReps" class="form-input" min="1" max="30" value="8" required>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary" style="width:100%;">Estimate 1-Rep Max</button>
+                </form>
+
+                <div id="oneRmResultBox" class="calc-result-box" aria-live="polite">
+                  <div class="calc-score" id="rmScore">101 kg</div>
+                  <div class="calc-category">Estimated 1-Rep Max &amp; Working Zones</div>
+                  <div class="calc-zones">
+                    <div class="calc-zone"><strong id="rmStrength">86 kg</strong><span>Strength (85%)</span></div>
+                    <div class="calc-zone"><strong id="rmHypertrophy">73 kg</strong><span>Muscle (72%)</span></div>
+                    <div class="calc-zone"><strong id="rmEndurance">61 kg</strong><span>Endurance (60%)</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Screenshot Gallery (8 Play Store Graphics + Lightbox)
+         ========================================================================== -->
+    <section id="screenshots" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Inside Repify</div>
+          <h2 class="section-title">Explore Every <span>Screen</span></h2>
+          <p class="section-desc">
+            Designed for readability on the gym floor with clean contrast, zero clutter, and fast offline navigation. Tap any screen to view it up close.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="screen-card" data-title="Workout Hub — Gym &amp; Home">
+            <button type="button" class="screen-trigger" aria-label="View Workout Hub screenshot">
+              <img src="assets/screens/01_workout_hub.webp" alt="Repify Workout Hub screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Workout Hub</strong>
+              <span>326 Gym &amp; 137 Home bodyweight exercises</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-title="Exercise Demos &amp; Muscle Maps">
+            <button type="button" class="screen-trigger" aria-label="View Exercise Demos screenshot">
+              <img src="assets/screens/02_exercise_demos.webp" alt="Repify Exercise Demos and Muscle Maps screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Exercise Demos</strong>
+              <span>Looping videos, anatomy maps &amp; cues</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-title="16 Structured Training Plans">
+            <button type="button" class="screen-trigger" aria-label="View Training Plans screenshot">
+              <img src="assets/screens/03_training_plans.webp" alt="Repify Training Plans screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Training Plans</strong>
+              <span>12- to 24-week splits with rest days</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-title="Guided Workout Player">
+            <button type="button" class="screen-trigger" aria-label="View Guided Workout Player screenshot">
+              <img src="assets/screens/04_guided_player.webp" alt="Repify Guided Workout Player screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Guided Player</strong>
+              <span>Set logger, prev lifts &amp; auto rest timer</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-title="Custom Routines Builder">
+            <button type="button" class="screen-trigger" aria-label="View Custom Routines screenshot">
+              <img src="assets/screens/05_custom_routines.webp" alt="Repify Custom Routines screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Custom Routines</strong>
+              <span>Build splits with custom week start day</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-title="Diet &amp; Nutrition Guides">
+            <button type="button" class="screen-trigger" aria-label="View Diet and Nutrition screenshot">
+              <img src="assets/screens/06_diet_nutrition.webp" alt="Repify Diet and Nutrition screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Diet &amp; Nutrition</strong>
+              <span>6 meal plans with macro breakdowns</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-title="7 Fitness Calculators">
+            <button type="button" class="screen-trigger" aria-label="View Fitness Calculators screenshot">
+              <img src="assets/screens/07_fitness_calculators.webp" alt="Repify Fitness Calculators screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Fitness Calculators</strong>
+              <span>BMI, calories, macros, water, BF% &amp; 1RM</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-title="Progress &amp; Optional Cloud Sync">
+            <button type="button" class="screen-trigger" aria-label="View Progress Tracking screenshot">
+              <img src="assets/screens/08_progress_offline.webp" alt="Repify Progress and Cloud Sync screenshot" loading="lazy" width="720" height="1280">
+            </button>
+            <figcaption>
+              <strong>Progress &amp; Sync</strong>
+              <span>Streaks, volume, PRs &amp; Google backup</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Why Choose Repify
+         ========================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Why Repify</div>
+          <h2 class="section-title">Built for <span>Real Training</span></h2>
+          <p class="section-desc">Everything you need to stay consistent—without clutter, loading spinners, or mandatory sign-ups.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon is-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1l22 22M16.72 11.06A10.94 10.94 0 0119 12.55M5 12.55a10.94 10.94 0 015.17-2.39M10.71 5.05A16 16 0 0122.58 9M1.42 9a15.91 15.91 0 014.7-2.88M8.53 16.11a6 6 0 016.95 0M12 20h.01" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="benefit-title">100% Offline Support</h3>
+            <p class="benefit-desc">All 326 exercise videos, thumbnails, muscle maps, plans, calculators, and logs work instantly without mobile data.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8m16-4V6a2 2 0 00-2-2H6a2 2 0 00-2 2v2m16 0H4" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="benefit-title">Free &amp; All Unlocked</h3>
+            <p class="benefit-desc">Every exercise, 16 training programs, custom routine builder, diet guide, and calculator is free to use (ad-supported).</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon is-indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="benefit-title">Privacy-First Guest Mode</h3>
+            <p class="benefit-desc">No forced login. Data stays locally on your device, with optional Google Sign-In cloud backup and one-tap deletion.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon is-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 7h4v4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="benefit-title">Progress &amp; Personal Notes</h3>
+            <p class="benefit-desc">Track streaks, weekly volume, and estimated 1RM PRs—plus keep private form notes per exercise alongside example tips.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         About Repify & Legal / Support Links
+         ========================================================================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About <span>Repify</span></h2>
+          <p class="section-desc">Your structured gym &amp; home training companion for Android.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div>
+              <h3>Train With Clarity &amp; Consistency</h3>
+              <p>
+                Repify brings everything a lifter or home trainee needs into one fast, offline-first app—pairing clean exercise demonstrations and shaded muscle anatomy maps with structured weekly splits, nutrition guides, and practical progress tracking.
+              </p>
+
+              <ul class="about-checklist">
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>326 gym &amp; bodyweight home exercises bundled offline</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>16 curated 12- to 24-week splits &amp; custom routine builder</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Guided Workout Player with rest timer, notes &amp; PR tracking</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>6 diet guides plus BMI, Calorie, Macro, Water, BF% &amp; 1RM tools</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="version-pill">
+              <span>Android 8.0+</span>
+              <span aria-hidden="true">&bull;</span>
+              <span>Version 1.0.1</span>
+              <span aria-hidden="true">&bull;</span>
+              <span>com.repify.workout</span>
+            </div>
+          </div>
+
+          <div class="connect-card">
+            <div>
+              <h3>Support &amp; Policies</h3>
+              <p>Questions, feature suggestions, or privacy requests? Reach out anytime or review our policy documents.</p>
+
+              <div class="contact-links">
+                <a class="contact-row" href="mailto:contact@repify.com">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="contact-row-meta">
+                    <strong>Email Support</strong>
+                    <span>contact@repify.com</span>
+                  </span>
+                  <span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+
+                <a class="contact-row" href="privacy-policy.html">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="contact-row-meta">
+                    <strong>Privacy Policy</strong>
+                    <span>Data safety, ads consent &amp; account deletion</span>
+                  </span>
+                  <span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+
+                <a class="contact-row" href="terms-and-conditions.html">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="contact-row-meta">
+                    <strong>Terms &amp; Conditions</strong>
+                    <span>Personal license &amp; health disclaimer</span>
+                  </span>
+                  <span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+
+                <a class="contact-row" href="https://play.google.com/store/apps/details?id=com.repify.workout" target="_blank" rel="noopener noreferrer">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186c-.198-.198-.31-.47-.31-.762V2.576c0-.292.112-.564.31-.762zM15.207 13.414l2.585 2.586-11.834 6.76 9.249-9.346zm0-2.828L5.958 1.24l11.834 6.76-2.585 2.586zm1.414 1.414l3.965 2.266c.642.367 1.014.992 1.014 1.734s-.372 1.367-1.014 1.734l-3.965 2.266-2.414-2.414 2.414-2.414z"/></svg>
+                  </span>
+                  <span class="contact-row-meta">
+                    <strong>Google Play Store</strong>
+                    <span>Download Repify for Android</span>
+                  </span>
+                  <span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FAQ Accordion
+         ========================================================================== -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+          <p class="section-desc">Quick answers about workouts, offline access, nutrition tools, and privacy.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item active">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Can I use Repify 100% offline?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. All 326 exercise video demos, thumbnails, muscle illustrations, 16 training plans, custom routines, favorites, workout logs, calculators, and diet guides are bundled offline. Internet access is only used for ads, consent checks, optional Google cloud backup, notifications, app updates, or sending feedback.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Is Repify free to use?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. The full exercise library, all 16 training plans, custom routine builder, guided workout player, diet guides, and fitness calculators are free to use and supported by ads. Optional Repify Premium features are planned for a future release.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What if I work out at home with no equipment?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Switch the Workout tab toggle to <strong>Home Workout</strong> to browse 137 bodyweight exercises with step-by-step form cues, or follow zero-equipment programs like <em>Zero-Equipment Home Shred</em> and <em>20&ndash;30 Min Daily HIIT &amp; Core</em>.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I build my own custom workout routines?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Open <strong>Plans &rarr; My Routines</strong> to create a custom split, pick exercises and target sets, save any curated program day, or add individual exercises directly from their detail screen.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do I need to create an account to use Repify?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. You can use Repify immediately without signing in—your data stays locally on your device. If you want cloud backup across devices, you can optionally sign in with Google in Profile.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I delete my account or workout data?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Signed-in users can permanently delete their account, cloud-synced data, and local history inside <strong>Profile &rarr; Delete Account</strong>. In guest mode, clear Repify storage in Android Settings or uninstall the app. See our <a href="privacy-policy.html#account-deletion">Account Deletion guide</a> for details.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Final Download CTA Banner
+         ========================================================================== -->
+    <section id="download" class="section section-alt">
+      <div class="container">
+        <div class="cta-banner-wrapper">
+          <h2 class="cta-banner-title">Ready to Start Your <span>Next Session?</span></h2>
+          <p class="cta-banner-desc">
+            Download Repify on Android for 326 offline exercises, 16 structured training plans, custom routines, meal guides, and built-in calculators.
+          </p>
+          <div class="cta-action-row">
+            <a href="https://play.google.com/store/apps/details?id=com.repify.workout" target="_blank" rel="noopener noreferrer" class="btn-playstore" aria-label="Download Repify free on Google Play">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186c-.198-.198-.31-.47-.31-.762V2.576c0-.292.112-.564.31-.762zM15.207 13.414l2.585 2.586-11.834 6.76 9.249-9.346zm0-2.828L5.958 1.24l11.834 6.76-2.585 2.586zm1.414 1.414l3.965 2.266c.642.367 1.014.992 1.014 1.734s-.372 1.367-1.014 1.734l-3.965 2.266-2.414-2.414 2.414-2.414z"/>
+              </svg>
+              <div>
+                <span class="btn-text-sub">DOWNLOAD FREE ON</span>
+                <span class="btn-text-main">Google Play</span>
+              </div>
+            </a>
+
+            <button class="btn-qr-trigger" type="button" aria-label="Open QR Code download modal">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+                <path d="M14 14h3v3h-3zM20 14v.01M17 20h3v-3M14 20h.01"></path>
+              </svg>
+              <span>Scan QR Code</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand-logo" aria-label="Repify Home">
+            <img src="assets/repify_logo.webp" alt="Repify" class="brand-wordmark" width="128" height="48">
+          </a>
+          <p>
+            Your structured gym &amp; home training companion. 326 offline exercises, 16 training plans, guided workout player, meal guides, and calculators.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#exercises">Exercises</a></li>
+            <li><a href="#plans">Training Plans</a></li>
+            <li><a href="#tools">Diet &amp; Calculators</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Support</h4>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+            <li><a href="privacy-policy.html#account-deletion">Account Deletion</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Download</h4>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/details?id=com.repify.workout" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            <li><a href="#download" class="btn-qr-trigger">Scan QR Code</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Repify. All Rights Reserved.</p>
+        <p>Support: <a href="mailto:contact@repify.com">contact@repify.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- QR Code Modal -->
+  <div class="modal-overlay" role="dialog" aria-modal="true" aria-label="Scan QR Code to download Repify">
+    <div class="modal-card">
+      <button class="modal-close-btn" type="button" aria-label="Close dialog">&times;</button>
+      <h3>Get Repify on Android</h3>
+      <p>Scan with your phone camera to open Repify directly on Google Play:</p>
+      <img src="assets/qr_playstore.webp" alt="Google Play QR Code for Repify" class="modal-qr-img" width="200" height="200">
+      <a href="https://play.google.com/store/apps/details?id=com.repify.workout" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="width:100%;">
+        Open on Google Play
+      </a>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close screenshot preview">&times;</button>
+      <button type="button" class="lightbox-nav" id="lightboxPrev" aria-label="Previous screenshot">&#8249;</button>
+      <div class="lightbox-media">
+        <img id="lightboxImg" src="assets/screens/01_workout_hub.webp" alt="Repify screenshot preview">
+        <div class="lightbox-bar">
+          <p id="lightboxCaption" class="lightbox-caption"></p>
+          <span id="lightboxCount" class="lightbox-count"></span>
+        </div>
+      </div>
+      <button type="button" class="lightbox-nav" id="lightboxNext" aria-label="Next screenshot">&#8250;</button>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
